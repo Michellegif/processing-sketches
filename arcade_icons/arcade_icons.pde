@@ -27,5 +27,17 @@ fill(0,0,255);
 ellipse(288,90,12,14);
 ellipse(324,90,12,14);
 // Power-up (bottom-left quarter)
-
+stroke(0,255,0);
+strokeWeight(5);
+line(80,220,45,260);
+line(80,220,100,270);
+fill(255,0,0);
+noStroke();
+ellipse(40,290,60,60);
+ellipse(95,290,60,60);
+fill(242,230,239);
+ellipse(20,280,10,10);
+ellipse(85,280,10,10);
+fill(0,255,0);
+ellipse(100,220,40,15);
 // My icon (bottom-right quarter)
