@@ -41,3 +41,11 @@ ellipse(85,280,10,10);
 fill(0,255,0);
 ellipse(100,220,40,15);
 // My icon (bottom-right quarter)
+fill(191,206,125);
+triangle(250,340,300,260,340,340);
+fill(0);
+ellipse(280,260,50,50);
+fill(191,206,125);
+ellipse(290,250,25,25);
+ellipse(280,260,20,20);
+ellipse(305,260,20,20);
