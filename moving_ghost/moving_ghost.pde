@@ -2,8 +2,8 @@
 // A ghost that moves, drawn with variables
 // By: Michelle
 
-int ghostX = 55;   // the center of the ghost's dome
-int ghostY = 325;
+int ghostX = 50;   // the center of the ghost's dome
+int ghostY = 150;
 
 void setup() {
   size(400, 400);
@@ -11,9 +11,9 @@ void setup() {
 }
 
 void draw() {
-  background(0);
-ghostX = mouseX;    // the ghost follows the mouse
-ghostY = mouseY;
+ background(0);
+//ghostX = mouseX;    // the ghost follows the mouse
+//ghostY = mouseY;
 
 
 // Ghost
@@ -30,4 +30,8 @@ ellipse(ghostX+18, ghostY+5, 26, 32);
 fill(0, 0, 255);                          // pupils
 ellipse(ghostX-12, ghostY+10, 12, 14);
 ellipse(ghostX+24, ghostY+10, 12, 14);
+int speed = 5;   // pixels per frame
+ghostX = min(ghostX + speed, width - 50);   // float right, and stop at the edge
+//println("ghostX is " + ghostX);
+
 }
